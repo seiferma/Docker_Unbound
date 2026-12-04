@@ -1,6 +1,6 @@
 variable "VERSION" {
-  # renovate: datasource=repology depName=alpine_3_24/unbound versioning=loose
-  default = "1.25.2-r2"
+  # renovate: datasource=repology depName=alpine_3_25/unbound versioning=loose
+  default = "1.26.2-r0"
 }
 
 group "default" {
